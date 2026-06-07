@@ -1,0 +1,60 @@
+# Miscellaneous
+*.class
+*.log
+*.pyc
+*.swp
+.DS_Store
+.atom/
+.buildlog/
+.history
+.svn/
+migrate.log
+
+# IntelliJ related
+*.iml
+*.ipr
+*.iws
+.idea/
+
+# The Directory-based project format:
+.idea/modules.xml
+.idea/workspace.xml
+.idea/tasks.xml
+.idea/datasources.xml
+.idea/webServers.xml
+
+# The Dark theme
+.idea/codeStyles/Project.xml
+.idea/codeStyles/codeStyleConfig.xml
+
+# Visual Studio Code related
+.vscode/
+
+# Flutter/Dart/Pub related
+build/
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub-cache/
+.pub/
+android/key.properties
+ios/Flutter/Generated.xcconfig
+ios/Flutter/flutter_export_environment.sh
+ios/Flutter/flutter_settings.gradle
+ios/Flutter/flutter_settings.properties
+ios/Flutter/flutter_settings.xml
+ios/Flutter/flutter_settings.yaml
+ios/Flutter/flutter_settings.txt
+ios/Flutter/flutter_settings.json
+ios/Flutter/flutter_settings.bin
+ios/Flutter/flutter_settings.cfg
+ios/Flutter/flutter_settings.ini
+ios/Flutter/flutter_settings.conf
+ios/Flutter/flutter_settings.db
+ios/Flutter/flutter_settings.db-journal
+ios/Flutter/flutter_settings.db-sqlite
+ios/Flutter/flutter_settings.db-sqlite-journal
+ios/Flutter/flutter_settings.db-wal
+ios/Flutter/flutter_settings.db-shm
+ios/Flutter/flutter_settings.db-lock
